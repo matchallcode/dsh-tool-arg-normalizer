@@ -19,7 +19,7 @@ Quantized local models (e.g., 3-bit / 4-bit GGUF / NInfer models) occasionally e
 ### From GitHub (Web / Custom Profile)
 
 ```bash
-dsh plugin --profile web add github:Maximora-byte/dsh-tool-arg-normalizer
+dsh plugin --profile web add github:matchallcode/dsh-tool-arg-normalizer
 ```
 
 ### From npm (once published)
@@ -63,7 +63,7 @@ In your profile's `cordis.patch.yml`:
 ### 安装命令
 
 ```bash
-dsh plugin --profile web add github:Maximora-byte/dsh-tool-arg-normalizer
+dsh plugin --profile web add github:matchallcode/dsh-tool-arg-normalizer
 ```
 
 ## License

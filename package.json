@@ -45,10 +45,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Maximora-byte/dsh-tool-arg-normalizer.git"
+    "url": "git+https://github.com/matchallcode/dsh-tool-arg-normalizer.git"
   },
-  "homepage": "https://github.com/Maximora-byte/dsh-tool-arg-normalizer#readme",
+  "homepage": "https://github.com/matchallcode/dsh-tool-arg-normalizer#readme",
   "bugs": {
-    "url": "https://github.com/Maximora-byte/dsh-tool-arg-normalizer/issues"
+    "url": "https://github.com/matchallcode/dsh-tool-arg-normalizer/issues"
   }
 }
